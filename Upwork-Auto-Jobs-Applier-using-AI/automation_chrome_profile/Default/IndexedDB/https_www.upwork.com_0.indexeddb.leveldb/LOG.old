@@ -1,0 +1,14 @@
+2025/12/19-13:55:37.303 3dac Reusing MANIFEST E:\Hasheem M\Tasks\upwork\Upwork-Auto-Jobs-Applier-using-AI\automation_chrome_profile\Default\IndexedDB\https_www.upwork.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/12/19-13:55:37.306 3dac Recovering log #127
+2025/12/19-13:55:37.307 3dac Reusing old log E:\Hasheem M\Tasks\upwork\Upwork-Auto-Jobs-Applier-using-AI\automation_chrome_profile\Default\IndexedDB\https_www.upwork.com_0.indexeddb.leveldb/000127.log 
+2025/12/19-13:55:37.308 3dac Delete type=2 #125
+2025/12/19-13:55:37.467 3dac Level-0 table #132: started
+2025/12/19-13:55:37.474 3dac Level-0 table #132: 1633 bytes OK
+2025/12/19-13:55:37.476 3dac Delete type=0 #127
+2025/12/19-13:55:37.478 3dac Manual compaction at level-0 from '\x00L\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00M\x00\x00\x00' @ 0 : 0; will stop at '\x00L\x00\x00\x05' @ 3239 : 1
+2025/12/19-13:55:37.479 3dac Compacting 1@0 + 1@1 files
+2025/12/19-13:55:37.504 3dac Generated table #133@0: 400 keys, 52966 bytes
+2025/12/19-13:55:37.504 3dac Compacted 1@0 + 1@1 files => 52966 bytes
+2025/12/19-13:55:37.505 3dac compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/12/19-13:55:37.507 3dac Delete type=2 #132
+2025/12/19-13:55:37.508 3dac Manual compaction at level-0 from '\x00L\x00\x00\x05' @ 3239 : 1 .. '\x00M\x00\x00\x00' @ 0 : 0; will stop at (end)

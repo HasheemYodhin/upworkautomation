@@ -1,0 +1,100 @@
+Title: Crypto trading bot
+Link: https://www.upwork.com/jobs/Crypto-trading-bot_~022001996343040909444/?referrer_url_path=/nx/search/jobs
+Description: Looking for a Crypto Trading Bot Developer + Backtesting I am looking for an experienced developer to build an automated crypto trading bot based on clearly defined strategy parameters, as well as to run a full backtest and initial strategy validation. 📌 Project Scope Develop a fully automated crypto trading bot according to a detailed technical specification Strategy type: level-based trading (breakouts / false breakouts / rejections) Market: Crypto Futures Support multi-account architecture Support centralized exchanges and prop firm accounts Perform backtesting with detailed reports ⚙️ Developer Requirements Proven experience building crypto trading bots Strong knowledge of: Exchange APIs (Binance / Bybit / OKX) Futures / Perpetual contracts Risk management and position sizing Ability to implement: trade entries and exits stop loss / take profit logic risk limits and kill-switches (daily loss, max drawdown) Clean, readable, and well-documented code ✅ Must-Have Features Support for multiple accounts trading simultaneously Independent risk settings per account Trade and risk logging Backtesting with clear performance metrics: PnL win rate average RR maximum drawdown Strict adherence to the provided strategy rules (no discretionary changes) ➕ Nice to Have Experience working with prop trading firms Implementation of anti-flag execution logic (random delays, account isolation) Strategy optimization experience Willingness to provide long-term support 📦 Deliverables Fully functional trading bot Source code Setup and configuration documentation Backtest report Option for ongoing collaboration 💰 Budget Open for discussion. Experience and quality are more important than the lowest price. 📩 To Apply, Please Include Brief description of your experience with crypto trading bots Examples of similar projects (if available) Preferred tech stack Estimated timeline
+Job Type: Fixed price
+Experience Level: Expert
+Budget: Est. budget:
+$100.00
+
+---
+
+Title: Python Educational Video Course Creator
+Link: https://www.upwork.com/jobs/span-class-highlight-Python-span-Educational-Video-Course-Creator_~022001336686418897721/?referrer_url_path=/nx/search/jobs
+Description: Сodefinity.com is a dynamic online learning platform that provides high-quality educational content. We are seeking talented and motivated Content Developers to join our team of passionate professionals committed to delivering exceptional educational experiences to our users. For this position, we are looking for a specialist who can explain everything about in a video format simply, engagingly, and comprehensively. Additionally, the course should be practical, introducing users to all the essential aspects of this topic in one course. The specialist will be responsible for everything, from creating the course plan to producing high-quality videos: both visuals and sound must be of a high standard. Course level: for complete beginners. Course length: 2-3 hours. Video format: with or without a person on screen, live recordings/AI, animations/demonstrations, etc. Payment is negotiable.
+Job Type: Fixed price
+Experience Level: Intermediate
+Budget: Est. budget:
+$3,500.00
+
+---
+
+Title: Tool Development for Identifying Viral Trends for Merch Sales
+Link: https://www.upwork.com/jobs/Tool-Development-for-Identifying-Viral-Trends-for-Merch-Sales_~022001994705064534148/?referrer_url_path=/nx/search/jobs
+Description: We are seeking a skilled developer to create a tool that identifies viral trends suitable for clothing merchandise. The tool should analyze social media, search trends, and popular culture to pinpoint trends that have high potential for conversion into sales. Additionally, we want the tool to be scalable to accommodate future growth in our print-on-demand (POD) business. If you have experience with trend analysis and e-commerce development, we would love to hear from you!
+Job Type: Fixed price
+Experience Level: Intermediate
+Budget: Est. budget:
+$3,000.00
+
+---
+
+Title: Make.com Expert Needed for AI Agent Development
+Link: https://www.upwork.com/jobs/Make-com-Expert-Needed-for-Agent-Development_~022001948242772669165/?referrer_url_path=/nx/search/jobs
+Description: Job Description: I have built a functional prototype of https://www.google.com/search?q=Dragon.com, an AI-driven content engine. It transforms Telegram voice/text notes into professional social media posts (LinkedIn, FB, IG) using OpenAI/Gemini and Metricool. The prototype works, but I need a Senior Architect to professionalize, stabilize, and scale the entire engine. We are moving from a "hacker" version to a production-ready, high-performance system. The Mission: You will be responsible for re-architecting the system into 4 distinct, optimized scenarios: Ingest: Telegram webhook handling (Audio transcription/Normalization). Text Generation: Multi-channel post generation (Strict JSON I/O). Image Generation: Generate/Edit/Keep modes via DALL-E/Midjourney/Cloudinary. Publishing: Multi-platform orchestration via Metricool API. Technical Requirements (Mandatory): Expert level in Make.com: You must be a master of complex routing, JSON parsing, and HTTP requests. State Management: Implementation of Data Stores for session tracking and caching (texts/images). Latency Obsession: Our goal is 20s for text and 40s for image. You must know how to optimize API calls. Robust Error Handling: Every step must have fallbacks, retries (backoff), and structured error returns (no raw exceptions). Documentation: You must deliver clean Blueprints, a Readme, and documented run-tests. What is already prepared: I have a 15-point Detailed Technical Mission Sheet including strict Input/Output contracts, Data Store schemas, and prompt packs. You won’t waste time guessing; you will execute a high-level plan. Budget: $2,000 - $4,000 (Fixed Price). We pay for quality, speed, and reliability. This is not a "learn-as-you-go" project. To Apply: Please answer the following: What is the most complex Data Store architecture you have built on Make? How do you handle 40-second timeout issues with Image Generation APIs in Make? Mention "DRAGON" at the start of your application so I know you’ve read the requirements.
+Job Type: Fixed price
+Experience Level: Expert
+Budget: Est. budget:
+$2,000.00
+
+---
+
+Title: Full-Stack Developer Needed | Python, Django, React
+Link: https://www.upwork.com/jobs/Full-Stack-Developer-Needed-span-class-highlight-Python-span-Django-React_~022001992506141008784/?referrer_url_path=/nx/search/jobs
+Description: We are seeking an experienced Full-Stack Developer proficient in Python, Django, and React to join our development team. The ideal candidate will be responsible for designing and implementing web applications, ensuring high performance and responsiveness. You should have a strong background in both front-end and back-end technologies, and be capable of collaborating with designers and other developers. If you are passionate about building scalable applications and have a keen eye for detail, we want to hear from you!
+Job Type: Fixed price
+Experience Level: Intermediate
+Budget: Est. budget:
+$500.00
+
+---
+
+Title: Scrape website and send response in websocket
+Link: https://www.upwork.com/jobs/Scrape-website-and-send-response-websocket_~022001988914801763216/?referrer_url_path=/nx/search/jobs
+Description: I need someone to build a robust scraping tool, that scrapes a specific section of this website: https://trade.padre.gg/tracker. This has an authentication layer that will need to be factored in. Ideally you will identify an endpoint (hidden or otherwise) that we can use to scrape data that is dynamically updated on the website. I then need you to package the json response, apply a timestamp, into a websocket that will be used to connect to from an external bot. Speed is about the most important thing here. The website itself is scraping X and I need the results that are dynamically populated on the website, automatically relayed via a websocket. We are talking milliseconds here, and ideally the time from when it hits padre.gg to my websocket, should be less than 50ms. If you're up to the task, let's talk.
+Job Type: Fixed price
+Experience Level: Intermediate
+Budget: Est. budget:
+$100.00
+
+---
+
+Title: Senior Backend Developer Needed for Scalable EdTech Platform (Azure | AI | Storage)
+Link: https://www.upwork.com/jobs/Senior-Backend-Developer-Needed-for-Scalable-EdTech-Platform-Azure-Storage_~022001986599463002244/?referrer_url_path=/nx/search/jobs
+Description: This job is for a UK EdTech company building a language learning experience for teachers. We’re looking for a highly experienced senior developer (8+ years of experience) to continue building on our existing codebase (not starting from scratch). You’ll integrate new features, complete partial implementations, and ensure scalability/security. Scope of Work: You will work on the following features (all Figma UI designs will be provided to you): User account pages: Populate pages from existing db forms. Class booking page: Implement new UI Classroom: Complete end-to-end teacher-student meetings (~30% done, calls already functional). Teacher Lesson Management: Pages for accepting/declining lessons, viewing upcoming schedules and managing previous lessons. Homework Dashboard: Implement UI for reviewing student-submitted homework. Student Booking Page: Build student-facing booking page. Learning Pad: Update existing UI per new Figma designs. Tech Requirements: Azure cloud services Azure Communication Services Azure AI Speech Services (STT, TTS, Translation) Azure Cosmos DB or similar for scalable storage Deep experience with backend architecture for large-scale applications Strong skills in secure authentication and data privacy handling Familiarity with real-time applications and scheduling logic Ability to work with and extend an existing codebase Nice to have: Familiarity with Figma for accurate design implementation All infrastructure must be built with scalability in mind. Accountability Requirements: -You’ll be expected to work independently and communicate proactively -You must provide daily progress updates e.g., PR, commits, branches, screen recordings, screenshots as evidence of progress. -Quality-focused mindset -You must have the time commitment to deliver the work during the 6-9 week project duration e.g., work ~4 days per week. If you have changing life circumstances where you miss work, or you fail to provide updates on the days you work, or skip more than 2 meetings in a row then this project is not for you. The project will be cancelled. Timeline & Budget: Estimated time: 6–9 weeks (with extra room for high-quality work to take priority) Your Team Lead engineer: Will cover the front and back-end in several meetings and will review the first few PRs. Lead designer: Will be available daily for all other queries such as Designs, User Flows, explanations. Important Notes: Selected applicants will be asked to complete a brief technical code quiz during the interview. This is only for us to understand your thinking because this job is only for highly experienced individuals. Think of it as showing us how you would build a chair, using coding as your carpentry! Confidentiality / NDA Requirement: Interviewed candidates will be required to sign on Upwork a Non-Disclosure Agreement (NDA) before project materials, Azure logins, front-end designs, Figma designs and additional project documentation details are shared. Please only apply if you are comfortable with this requirement. Strictly No Agencies! Please don’t use AI tools to apply. There is no need to write long essays. Just say hi, tell us why you're interested, and be yourself! We’re hiring you, not your AI assistant. A few short sentences from the heart is all it takes. We value working with authentic down-to-earth people. And we will check that the English you use matches how you speak in real life.
+Job Type: Fixed price
+Experience Level: Expert
+Budget: Est. budget:
+$1,000.00
+
+---
+
+Title: API Integration Debug & Data Mapping Fix (Expert Developers Only)
+Link: https://www.upwork.com/jobs/API-Integration-Debug-Data-Mapping-Fix-Expert-Developers-Only_~022001980921050669188/?referrer_url_path=/nx/search/jobs
+Description: I’m looking for an expert-level developer only to handle a small but technical task related to an existing API integration. The API is already connected; however, there is a minor issue with response data mapping and state handling on the frontend. This task is not for beginners. It requires strong debugging skills and a solid understanding of how APIs, async logic, and frontend rendering work. Scope of Work: Analyze existing API response structure Fix incorrect data mapping / state handling Ensure accurate data rendering on the UI No new features or API creation required Tech Stack (already implemented): JavaScript / TypeScript React REST APIs Requirements: Expert-level experience only Strong API debugging skills Clean, efficient, and maintainable code Quick turnaround
+Job Type: Fixed price
+Experience Level: Expert
+Budget: Est. budget:
+$5.00
+
+---
+
+Title: Backend Developer Needed for Scalable CRM System
+Link: https://www.upwork.com/jobs/Backend-Developer-Needed-for-Scalable-CRM-System_~022001980818197013392/?referrer_url_path=/nx/search/jobs
+Description: We are looking for an experienced backend developer to enhance the scalability of our beloved site. The primary goal is to implement a robust backend infrastructure that will support the development of a comprehensive CRM system. The ideal candidate should have experience in building scalable applications and a deep understanding of database management, API development, and cloud services. If you're passionate about creating efficient and effective backend solutions, we would love to hear from you!
+Job Type: Fixed price
+Experience Level: Intermediate
+Budget: Est. budget:
+$1,000.00
+
+---
+
+Title: AI Engineer needed HSN Code Classification System (RAG-Based)
+Link: https://www.upwork.com/jobs/Engineer-needed-HSN-Code-Classification-System-RAG-Based_~022001980532887872400/?referrer_url_path=/nx/search/jobs
+Description: We are building an AI-powered HSN (Harmonized System Nomenclature) Code Classification System that automatically determines the correct HSN/HS codes for products based on natural-language product descriptions. The system should uses a Retrieval-Augmented Generation (RAG) architecture, combining official HSN handbooks and tariff documents with LLM reasoning to deliver accurate, explainable classifications. Project Goals 1. Automatically classify products into correct HSN/HS codes 2. Mimic real-world human classification workflows using a multi-step RAG pipeline 3. Provide explainable outputs with contextual justification 4. Support multi-country HSN/HS systems 5. Enable easy integration via REST APIs and CLI tooling Core Responsibilities - RAG System Design & Implementation - Design and maintain a Retrieval-Augmented Generation pipeline - Chunk, embed, and index official HSN/HS documents (PDFs, tariff guides) - Implement semantic search using a vector database - Optimize retrieval quality and prompt orchestration HSN Classification Logic - Implement a two-step classification flow: - dentify relevant HSN chapter (2-digit level) - Determine precise HSN code (6–8 digit level) - Ensure outputs include: HSN code Description Confidence score Classification reasoning API & Backend Development - Build and maintain FastAPI-based REST endpoints - Design clean request/response schemas - Integrate PostgreSQL for structured metadata (countries, chapters) - Ensure performance, reliability, and maintainability Technology Stack - Backend: , FastAPI - RAG Framework: LangChain - LLMs & Embeddings: OpenAI APIs - Vector Database: ChromaDB - Relational DB: PostgreSQL - Document Processing: PyPDF - Monitoring (Optional): LangSmith Requirements ✅ Strong experience with and API development ✅ Hands-on experience building RAG or LLM-based systems ✅ Understanding of vector databases and embeddings ✅ Familiarity with prompt engineering and retrieval strategies ✅ Experience with FastAPI, PostgreSQL, and async services ✅ Ability to design explainable AI workflows ✅ Comfort working with real-world, messy documents (PDFs, handbooks)
+Job Type: Fixed price
+Experience Level: Intermediate
+Budget: Est. budget:
+$100.00
+
+---
+
